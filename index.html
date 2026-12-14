@@ -1,0 +1,334 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Premium install studio — установка автосигнализаций в Алматы, Аскарова 21/14</title><meta name="description" content="Студия продажи и установки автосигнализаций в Алматы: Аскарова 21/14, ЖК Аль-Фараби, −2 этаж, вторая точка — Чуланова 77. Круглосуточно по записи. Сигнализации, видеорегистраторы, скрытая проводка. 5,0 в 2ГИС, 4 отзыва."><meta name="theme-color" content="#0A1411"><link rel="canonical" href="https://pro100site.github.io/premium-install/"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%273%27 fill=%27%23C6F04D%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27Arial%27 font-size=%2714%27 font-weight=%27bold%27 fill=%27%230A1411%27 text-anchor=%27middle%27%3EP%3C/text%3E%3C/svg%3E"><meta property="og:type" content="website"><meta property="og:title" content="Premium install studio — установка автосигнализаций в Алматы, Аскарова 21/14"><meta property="og:description" content="Студия продажи и установки автосигнализаций в Алматы: Аскарова 21/14, ЖК Аль-Фараби, −2 этаж, вторая точка — Чуланова 77. Круглосуточно по записи. Сигнализации, видеорегистраторы, скрытая проводка. 5,0 в 2ГИС, 4 отзыва."><meta property="og:url" content="https://pro100site.github.io/premium-install/"><meta property="og:site_name" content="Premium install studio"><meta property="og:image" content="https://pro100site.github.io/premium-install/img/og.jpg"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="720"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><style>
+:root{
+  --ink:#0A1411; --ink2:#0E1B16; --card:#122019; --card2:#16281F;
+  --line:#24382E; --line2:#31503F; --bone:#F0EDE4; --bone2:#E3DFD2;
+  --lime:#C6F04D; --lime-d:#9CC72E; --white:#F2F6EF; --mut:#8FA79A;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --text:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --head:"Bricolage Grotesque","IBM Plex Sans",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--white);font-family:var(--text);
+  font-size:16px;line-height:1.58;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.025em;margin:0;line-height:1.06}
+h2{font-size:clamp(1.5rem,6.2vw,2.3rem)}
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 18px}
+.mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.12em;font-size:10px}
+
+/* ── шапка ─────────────────────────────────────────────────── */
+.hd{position:fixed;top:0;left:0;right:0;z-index:80;background:rgba(10,20,17,.72);
+  backdrop-filter:blur(14px);border-bottom:1px solid rgba(36,56,46,.7)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:60px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand-t{min-width:0}
+.brand-n{display:block;font-family:var(--head);font-weight:700;font-size:16px;line-height:1.1;
+  letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand-s{display:none;font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--mut);margin-top:4px}
+.mk{width:40px;height:40px;flex:none;border-radius:4px;background:var(--lime);color:var(--ink);
+  display:flex;align-items:center;justify-content:center;font-family:var(--head);
+  font-weight:800;font-size:17px;letter-spacing:-.06em;position:relative;overflow:hidden}
+.mk::after{content:"";position:absolute;top:-6px;right:-10px;width:16px;height:52px;
+  background:var(--ink);transform:rotate(24deg)}
+.mk span{position:relative;z-index:1}
+.hd-tel{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  min-height:42px;min-width:42px;padding:0 11px;border-radius:4px;border:1px solid var(--line2);
+  color:var(--lime);font-family:var(--mono);font-size:12px;letter-spacing:.06em}
+.hd-tel b{display:none;font-weight:500}
+
+/* ── герой ─────────────────────────────────────────────────── */
+.hero{position:relative;overflow:hidden;padding:78px 0 0;
+  background:
+    radial-gradient(120% 70% at 85% 0%,rgba(198,240,77,.10),transparent 62%),
+    linear-gradient(180deg,#0A1411,#0C1813 60%,#0A1411)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(49,80,63,.28) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(49,80,63,.28) 1px,transparent 1px);
+  background-size:56px 56px;
+  mask-image:linear-gradient(180deg,transparent,#000 18%,#000 68%,transparent)}
+.hero .wrap{position:relative}
+.kick{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(198,240,77,.35);
+  border-radius:3px;padding:6px 10px;color:var(--lime);font-family:var(--mono);font-size:9px;
+  letter-spacing:.16em;text-transform:uppercase;line-height:1.2}
+.kick i{width:5px;height:5px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 3px rgba(198,240,77,.16)}
+h1{font-size:clamp(2.15rem,9.6vw,4.0rem);margin:18px 0 0;font-weight:800}
+h1 em{font-style:normal;color:var(--lime);display:inline-block;position:relative}
+.lead{color:#B9CBBF;font-size:16.5px;margin:16px 0 0;max-width:46ch}
+.lead b{color:var(--white);font-weight:500}
+.rate{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:18px 0 0;
+  font-size:13px;color:var(--mut)}
+.rate b{font-family:var(--head);font-size:22px;font-weight:800;color:var(--white);line-height:1}
+.rate .sep{width:1px;height:15px;background:var(--line2)}
+.cta{display:grid;grid-template-columns:1fr;gap:9px;margin:22px 0 0}
+.btn{display:flex;align-items:center;justify-content:center;gap:9px;min-height:54px;
+  border-radius:4px;font-weight:600;font-size:15.5px;padding:0 16px;text-align:center;
+  transition:transform .15s ease,background .15s ease,color .15s ease}
+.btn:active{transform:scale(.99)}
+.btn-a{background:var(--lime);color:#0A1411}
+.btn-a:hover{background:#D4FA6A}
+.btn-b{border:1px solid var(--line2);color:var(--white);background:rgba(255,255,255,.03)}
+.btn-b:hover{border-color:var(--lime);color:var(--lime)}
+.ic{flex:none}
+
+/* пульт: топ-схема */
+.pult{margin:26px 0 0;border:1px solid var(--line);border-radius:6px;background:
+  linear-gradient(160deg,#0F1F19,#0B1712);padding:14px 14px 12px;position:relative}
+.pult-h{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.pult-h span{font-family:var(--mono);font-size:9px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--mut)}
+.pult-h b{font-family:var(--mono);font-size:9px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--lime);font-weight:500}
+.pult svg{width:100%;height:auto;display:block;max-height:330px;margin:0 auto}
+.pult-lg{display:grid;grid-template-columns:1fr 1fr;gap:7px 12px;margin-top:10px;
+  padding-top:10px;border-top:1px solid var(--line)}
+.pult-lg div{display:flex;gap:7px;align-items:baseline;font-size:12px;color:#AEC2B6;line-height:1.35}
+.pult-lg i{font-family:var(--mono);font-size:9px;color:var(--lime);font-style:normal;flex:none}
+
+/* ── фото-лента ────────────────────────────────────────────── */
+.ribbon{padding:26px 0 0;background:var(--ink)}
+.ribbon-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:12px}
+.ribbon-h span{font-family:var(--mono);font-size:9px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--mut)}
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:9px;overflow-x:auto;
+  scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+  scrollbar-width:none;padding-bottom:4px}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{margin:0;position:relative;border-radius:5px;overflow:hidden;background:#0E1B16;
+  scroll-snap-align:start;border:1px solid var(--line)}
+.gal img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.92)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 11px 9px;
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#EAF3E6;
+  background:linear-gradient(transparent,rgba(10,20,17,.9))}
+
+/* ── секции ────────────────────────────────────────────────── */
+.sec{padding:40px 0 0}
+.sec-h{display:grid;gap:9px;margin-bottom:16px}
+.sec-h .num{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--lime)}
+.sub{color:var(--mut);font-size:14.5px;margin:0;max-width:64ch}
+
+/* аккордеон услуг */
+.acc{border-top:1px solid var(--line)}
+.acc details{border-bottom:1px solid var(--line)}
+.acc summary{display:grid;grid-template-columns:36px 1fr 22px;gap:12px;align-items:center;
+  padding:16px 2px;cursor:pointer;list-style:none;min-height:56px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+.acc .n{font-family:var(--mono);font-size:11px;color:var(--lime);letter-spacing:.08em}
+.acc .t{font-family:var(--head);font-size:17.5px;font-weight:600;letter-spacing:-.015em;line-height:1.22}
+.acc .pl{width:22px;height:22px;border:1px solid var(--line2);border-radius:3px;position:relative;flex:none}
+.acc .pl::before,.acc .pl::after{content:"";position:absolute;background:var(--lime);
+  left:50%;top:50%;transform:translate(-50%,-50%)}
+.acc .pl::before{width:10px;height:1.5px}
+.acc .pl::after{width:1.5px;height:10px;transition:transform .18s ease,opacity .18s ease}
+.acc details[open] .pl::after{opacity:0;transform:translate(-50%,-50%) scaleY(.2)}
+.acc details[open] .pl{background:rgba(198,240,77,.1);border-color:var(--lime)}
+.acc .body{padding:0 2px 18px 48px;color:#B9CBBF;font-size:14.5px;line-height:1.6}
+.acc .body ul{margin:9px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.acc .body li{position:relative;padding-left:14px;font-size:13.5px;color:var(--mut)}
+.acc .body li::before{content:"";position:absolute;left:0;top:8px;width:5px;height:1.5px;
+  background:var(--lime)}
+.acc .body p{margin:0}
+.note{font-size:12.5px;color:var(--mut);margin:14px 0 0;line-height:1.55;
+  border-left:2px solid var(--line2);padding-left:11px}
+
+/* процесс: рейка */
+.proc{display:grid;gap:16px}
+.rail{position:relative;padding-left:26px;display:grid;gap:2px}
+.rail::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:1px;
+  background:linear-gradient(var(--lime),var(--line) 55%,transparent)}
+.rail-r{position:relative;padding:10px 0 14px}
+.rail-r::before{content:"";position:absolute;left:-26px;top:16px;width:9px;height:9px;
+  border-radius:50%;background:var(--ink);border:1.5px solid var(--lime);transform:translateX(4px)}
+.rail-n{font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;color:var(--lime);
+  text-transform:uppercase}
+.rail-r b{display:block;font-family:var(--head);font-size:16.5px;font-weight:600;margin-top:3px;
+  letter-spacing:-.015em;line-height:1.25}
+.rail-r p{margin:5px 0 0;font-size:13.5px;color:#A9BDB1;line-height:1.55;max-width:46ch}
+.proc-pic{margin:0;position:relative;border-radius:5px;overflow:hidden;border:1px solid var(--line)}
+.proc-pic img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover}
+.proc-pic figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 12px 10px;
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#EAF3E6;
+  background:linear-gradient(transparent,rgba(10,20,17,.9))}
+
+/* отзывы: бумага */
+.revs{background:var(--bone);color:#12190F;padding:40px 0;margin-top:40px}
+.revs .sec-h .num{color:#5C7141}
+.revs h2{color:#101710}
+.quote{margin:0;border-top:2px solid #101710;padding-top:16px}
+.quote blockquote{margin:0;font-family:var(--head);font-weight:600;font-size:clamp(1.2rem,4.6vw,1.75rem);
+  line-height:1.3;letter-spacing:-.02em;max-width:44ch}
+.quote footer{margin-top:14px;font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;
+  text-transform:uppercase;color:#5D6B4F}
+.quote footer b{color:#12190F;font-weight:500}
+.mini{display:grid;gap:12px;margin-top:20px}
+.mini figure{margin:0;padding-left:21px;position:relative;font-size:14.5px;line-height:1.55;color:#2A3520}
+.mini figure::before{content:"“";position:absolute;left:0;top:-2px;font-family:var(--head);
+  font-size:30px;line-height:1;color:#8CA35F}
+.mini figcaption{margin-top:6px;font-family:var(--mono);font-size:9px;letter-spacing:.14em;
+  text-transform:uppercase;color:#69775A}
+.stars{display:flex;gap:3px;margin-bottom:12px}
+.stars svg{width:13px;height:13px;fill:#4C6B22}
+
+/* FAQ */
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-of-type{border-top:1px solid var(--line)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:15px 0;cursor:pointer;list-style:none;min-height:52px;font-family:var(--head);
+  font-size:15.5px;font-weight:600;letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--mono);color:var(--lime);font-size:17px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:0 0 16px;font-size:14px;color:#A9BDB1;line-height:1.6;max-width:62ch}
+
+/* контакты */
+.cont{display:grid;gap:12px}
+.addr{border:1px solid var(--line);border-radius:5px;padding:15px 14px;background:var(--card);
+  display:grid;gap:4px}
+.addr .lb{font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--lime)}
+.addr .st{font-family:var(--head);font-size:17px;font-weight:600;letter-spacing:-.015em;line-height:1.3}
+.addr .sm{font-size:12.5px;color:var(--mut)}
+.tel-big{display:flex;align-items:center;gap:11px;min-height:60px;border:1px solid var(--lime);
+  border-radius:5px;padding:0 15px;background:rgba(198,240,77,.06)}
+.tel-big .k{display:block;font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--mut)}
+.tel-big b{display:block;font-family:var(--head);font-size:21px;font-weight:700;letter-spacing:-.02em;
+  color:var(--white);line-height:1.2}
+.hours{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:5px 16px;margin-top:12px;
+  font-family:var(--mono);font-size:11.5px;color:var(--mut)}
+.hours div{display:flex;justify-content:space-between;gap:8px;padding:3px 0;
+  border-bottom:1px dotted var(--line)}
+.hours b{color:var(--white);font-weight:400}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+.chips a{display:inline-flex;align-items:center;gap:7px;min-height:46px;padding:0 13px;
+  border:1px solid var(--line2);border-radius:4px;font-size:13px;font-weight:500;color:var(--white)}
+.chips a:hover{border-color:var(--lime);color:var(--lime)}
+#map{height:300px;border-radius:5px;border:1px solid var(--line);background:#0E1B16;z-index:0}
+.leaflet-container{font-family:var(--text)}
+
+/* финал */
+.final{margin:40px 0 0;padding:34px 0 36px;border-top:1px solid var(--line);
+  background:radial-gradient(100% 80% at 80% 0%,rgba(198,240,77,.12),transparent 60%)}
+.final h2{max-width:20ch}
+.final p{color:#A9BDB1;font-size:14.5px;margin:12px 0 20px;max-width:48ch}
+.final .cta{max-width:360px}
+
+/* подвал */
+.ft{padding:24px 0 92px;color:var(--mut);font-size:12.5px;border-top:1px solid var(--line)}
+.ft .wrap{display:grid;gap:7px}
+.ft .fnt{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--lime);border-bottom:1px solid rgba(198,240,77,.4);display:inline-block;padding-bottom:2px}
+
+/* липкая панель */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:90;display:grid;grid-template-columns:1fr 1fr;
+  gap:8px;padding:9px 12px calc(9px + env(safe-area-inset-bottom));
+  background:rgba(10,20,17,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line);
+  transform:translateY(118%);transition:transform .26s ease}
+.sticky.on{transform:translateY(0)}
+.sticky .btn{min-height:48px;font-size:14px}
+
+.js .reveal{opacity:1}
+@media (prefers-reduced-motion:no-preference){
+  .js .reveal{opacity:0;transform:translateY(12px);transition:opacity .45s ease,transform .45s ease}
+  .js .reveal.in{opacity:1;transform:none}
+}
+@media (min-width:520px){
+  .brand-s{display:block}
+  .gal{grid-auto-columns:46%}
+  .pult-lg{grid-template-columns:repeat(4,1fr)}
+}
+@media (min-width:760px){
+  .hd{position:sticky}
+  .hero{padding:96px 0 30px}
+  .hd-tel b{display:inline}
+  .hd-tel{padding:0 14px;min-width:0;gap:8px}
+  .brand-n{font-size:17.5px}
+  .cta{grid-template-columns:auto auto;justify-content:start}
+  .cta .btn{padding:0 26px}
+  .gal{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible}
+  .sec{padding:54px 0 0}
+  .sec-h{grid-template-columns:1fr auto;align-items:end}
+  .sub{grid-column:1}
+  .acc summary{grid-template-columns:46px 1fr 24px;padding:18px 2px}
+  .acc .t{font-size:19px}
+  .acc .body{padding-left:62px;font-size:15px}
+  .proc{grid-template-columns:1.25fr .75fr;align-items:start;gap:26px}
+  .rail-r{padding:12px 0 16px}
+  .cont{grid-template-columns:1fr 1fr;align-items:start}
+  #map{height:100%;min-height:400px}
+  .mini{grid-template-columns:1fr 1fr;gap:22px}
+  .revs{padding:52px 0;margin-top:54px}
+  .final{padding:46px 0 48px}
+  .sticky{display:none}
+  .ft{padding:26px 0 36px}
+}
+@media (min-width:1000px){
+  h1{font-size:3.7rem}
+  .hero .wrap{display:grid;grid-template-columns:1.02fr .98fr;gap:34px;align-items:start}
+  .hero .wrap>.hero-t{grid-column:1}
+  .hero .wrap>.pult{grid-column:2;margin-top:6px;position:sticky;top:88px}
+  .lead{font-size:17.5px}
+}
+</style></head><body><header class="hd"><div class="wrap"><a class="brand" href="#top"><span class="mk"><span>P/S</span></span><span class="brand-t"><span class="brand-n">Premium install studio</span><span class="brand-s">установка сигнализаций · Алматы</span></span></a><a class="hd-tel" href="tel:+77017760937"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 3h3l2 5-2.2 1.6a13 13 0 0 0 6.6 6.6L16 14l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.2 2 2 0 0 1 5 3z"/></svg><b>+7 701 776 09 37</b></a></div></header><section class="hero" id="top"><div class="wrap"><div class="hero-t"><span class="kick"><i></i>Алматы · Наурызбайский район · 24/7 по записи</span><h1>Сигнализация и регистратор — <em>салон как будто и не трогали</em></h1><p class="lead">Студия продажи и установки автосигнализаций на Аскарова, 21/14. Работаем <b>круглосуточно по предварительной записи</b>: жгуты уходят за штатные панели, соединения на разъёмах, после монтажа показываем, что и где стоит.</p><div class="rate"><svg class="st" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><b>5,0</b><span>6 оценок · 4 отзыва в 2ГИС</span><span class="sep"></span><span>Аскарова 21/14 и Чуланова 77</span></div><div class="cta"><a class="btn btn-a" href="https://wa.me/77017760937" target="_blank" rel="noopener"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1.1.1-1.8-.1-1.8-.6-3.6-2.2-4.6-3.9-.4-.7-.7-1.5-.6-2.1 0-.5.4-1.3.8-1.6.2-.2.4-.2.6-.2h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.4.8 1.4 1.8 2.2 2.2.3.1.4.1.6-.1l.6-.7c.1-.2.3-.2.5-.1l1.6.8c.2.1.3.2.3.4 0 .2 0 .3-.1.6z"/></svg><span>Написать в WhatsApp</span></a><a class="btn btn-b" href="tel:+77017760937"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 3h3l2 5-2.2 1.6a13 13 0 0 0 6.6 6.6L16 14l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.2 2 2 0 0 1 5 3z"/></svg><span>Позвонить</span></a></div></div><figure class="pult"><div class="pult-h"><span>Зоны охраны</span><b>Схема 01</b></div>
+<svg viewBox="0 0 300 400" width="300" height="400" role="img"
+     aria-label="Схема автомобиля сверху с зонами охраны: периметр, салон, капот, багажник, сирена">
+  <g stroke="#31503F" stroke-width="1" stroke-dasharray="3 5" fill="none">
+    <circle cx="150" cy="196" r="132"/>
+    <circle cx="150" cy="196" r="96"/>
+  </g>
+  <g fill="#122019" stroke="#3F6653" stroke-width="1.4">
+    <rect x="96" y="54" width="108" height="284" rx="34"/>
+  </g>
+  <g fill="#0E1B16" stroke="#3F6653" stroke-width="1.1">
+    <path d="M108 106h84l-9 26h-66z"/>
+    <path d="M117 286h66l9 26h-84z"/>
+    <rect x="112" y="134" width="76" height="150" rx="10"/>
+  </g>
+  <g fill="#1B3228" stroke="#3F6653" stroke-width="1">
+    <rect x="86" y="112" width="11" height="40" rx="4"/><rect x="203" y="112" width="11" height="40" rx="4"/>
+    <rect x="86" y="246" width="11" height="40" rx="4"/><rect x="203" y="246" width="11" height="40" rx="4"/>
+  </g>
+  <g fill="#C6F04D">
+    <circle cx="150" cy="196" r="6" opacity=".95"/>
+    <circle cx="96" cy="72" r="3.6"/><circle cx="204" cy="72" r="3.6"/>
+    <circle cx="96" cy="320" r="3.6"/><circle cx="204" cy="320" r="3.6"/>
+    <circle cx="150" cy="60" r="3.2" opacity=".8"/>
+  </g>
+  <g stroke="#C6F04D" stroke-width="1.6" fill="none" opacity=".9">
+    <circle cx="150" cy="196" r="17"/><circle cx="150" cy="196" r="26" opacity=".45"/>
+  </g>
+  <g fill="#8FA79A" font-family="IBM Plex Mono,monospace" font-size="8.4" letter-spacing="1.4">
+    <text x="150" y="30" text-anchor="middle">КАПОТ</text>
+    <text x="150" y="382" text-anchor="middle">БАГАЖНИК</text>
+    <text x="252" y="192">САЛОН</text>
+    <text x="252" y="205" opacity=".65">ДАТЧИК</text>
+    <text x="48" y="192" text-anchor="end">ПЕРИМЕТР</text>
+    <text x="48" y="205" text-anchor="end" opacity=".65">+ УДАР</text>
+    <text x="150" y="199" text-anchor="middle" font-size="7"
+          fill="#0A1411" letter-spacing="0">БЛОК</text>
+  </g>
+  <g stroke="#C6F04D" stroke-width="1" fill="none" opacity=".55">
+    <path d="M212 196h34"/><path d="M88 196H54"/>
+    <path d="M150 122v50" stroke-dasharray="2 4"/>
+  </g>
+  <text x="150" y="356" text-anchor="middle" font-family="IBM Plex Mono,monospace"
+        font-size="7.6" letter-spacing="1.6" fill="#C6F04D" opacity=".8">ЗАПИСЬ · 24/7</text>
+</svg>
+<div class="pult-lg"><div><i>01</i>Периметр</div><div><i>02</i>Салон</div><div><i>03</i>Капот и багажник</div><div><i>04</i>Сирена и блок</div></div></figure></div></section><section class="ribbon"><div class="wrap"><div class="ribbon-h"><h2 style="font-size:1.3rem">Как это выглядит в работе</h2><span>3 кадра</span></div><div class="gal"><figure><img src="img/alarm.jpg" width="1152" height="864" alt="Комплект сигнализации, брелок и жгут проводов на верстаке" fetchpriority="high"><figcaption>Комплект и расходники</figcaption></figure><figure><img src="img/wiring.jpg" width="1152" height="864" loading="lazy" alt="Аккуратно уложенный жгут проводов за панелью автомобиля"><figcaption>Жгут за панелью</figcaption></figure><figure><img src="img/dvr.jpg" width="1152" height="864" loading="lazy" alt="Видеорегистратор на лобовом стекле автомобиля"><figcaption>Регистратор на стекле</figcaption></figure></div></div></section><section class="sec" id="services"><div class="wrap"><div class="sec-h"><span class="num">01 / Услуги</span><h2>Что ставим и с чем разбираемся</h2></div><div class="acc"><details open><summary><span class="n">01</span><span class="t">Продажа и установка автосигнализаций</span><span class="pl"></span></summary><div class="body"><p>Комплект подбираем под конкретную машину и под то, как вы ей пользуетесь: двор, паркинг, работа. Ставим у себя в студии, после монтажа настраиваем брелоки и объясняем, что и как срабатывает.</p><ul><li>подбор комплекта под модель авто</li><li>монтаж в студии, запись по телефону</li><li>настройка брелоков и проверка срабатываний</li></ul></div></details><details><summary><span class="n">02</span><span class="t">Видеорегистраторы, в том числе с задней камерой</span><span class="pl"></span></summary><div class="body"><p>Регистратор ставим так же, как сигнализацию: питание и провод камеры уходят под обшивку и по штатным жгутам, а не болтаются по салону.</p><ul><li>передняя и задняя камера</li><li>питание скрытой проводкой</li><li>проверка записи после монтажа</li></ul></div></details><details><summary><span class="n">03</span><span class="t">Скрытая прокладка проводки</span><span class="pl"></span></summary><div class="body"><p>Главное, за что хвалят в отзывах: после установки в салоне не видно ни жгута, ни лишних кнопок. Провода прячем за штатные панели, соединения — разъёмы и обжим, а не скрутки.</p><ul><li>жгуты за штатными панелями</li><li>разъёмы и термоусадка вместо скруток</li><li>салон остаётся в заводском виде</li></ul></div></details><details><summary><span class="n">04</span><span class="t">Поиск и устранение проблем с сигнализацией</span><span class="pl"></span></summary><div class="body"><p>Берём машины, где сигнализацию ставили не мы: находим причину, а не меняем блок наугад. В отзыве клиентка пишет, что проблему, которую не могли устранить долго, здесь решили за короткий срок.</p><ul><li>диагностика уже установленной системы</li><li>работа с чужим монтажом</li><li>объясняем, что было не так</li></ul></div></details><details><summary><span class="n">05</span><span class="t">Запчасти и комплектующие в наличии</span><span class="pl"></span></summary><div class="body"><p>Датчики, реле, брелоки и расходники держим на месте — не отправляем клиента искать запчасть по городу и не растягиваем установку на неделю.</p><ul><li>датчики, реле, брелоки</li><li>расходники для монтажа</li><li>наличие уточняйте по телефону</li></ul></div></details></div><p class="note">Цены в карточке 2ГИС нет — сумму называем по телефону до работ: она зависит от модели авто и комплекта. Ничего в прайс не дописываем «на глазок».</p></div></section><section class="sec" id="how"><div class="wrap"><div class="sec-h"><span class="num">02 / Порядок</span><h2>От звонка до проверки</h2></div><div class="proc"><div class="rail"><div class="rail-r"><div class="rail-n">01</div><b>Звонок или WhatsApp</b><p>Говорите модель авто и что нужно: сигнализация, регистратор или разобраться с тем, что уже стоит. Сразу называем цену работы — до того, как вы приехали.</p></div><div class="rail-r"><div class="rail-n">02</div><b>Время и адрес</b><p>Работаем круглосуточно, но по предварительной записи: выбираем время, когда машину поставят в бокс, а не «в очередь на подъёмнике».</p></div><div class="rail-r"><div class="rail-n">03</div><b>Монтаж</b><p>Аскарова 21/14, ЖК Аль-Фараби, −2 этаж — или вторая точка на Чуланова, 77. Жгуты прячем за штатные панели, соединения на разъёмах.</p></div><div class="rail-r"><div class="rail-n">04</div><b>Проверка при вас</b><p>Показываем, что срабатывает и как, отдаём брелоки с настройками. Если что-то не нравится в поведении системы —правим на месте.</p></div></div><figure class="proc-pic"><img src="img/salon.jpg" width="864" height="1152" loading="lazy" alt="Салон автомобиля после установки: заводские панели на месте, проводов не видно"><figcaption>Салон после монтажа</figcaption></figure></div></div></section><section class="revs" id="reviews"><div class="wrap"><div class="sec-h"><span class="num">03 / Отзывы</span><h2>Что пишут в 2ГИС</h2></div><div class="stars"><svg class="st" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg class="st" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg class="st" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg class="st" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg class="st" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div><figure class="quote"><blockquote>«Серик профессионал своего дела. Клиентоориентированность на уровне, высокое мастерство, запчасти для сигнализации всегда в наличии. Ставил у него сигнализацию и регистратор с задней камерой. Выполнено аккуратно, провода спрятаны, салон как будто и не трогали.»</blockquote><footer><b>Амирхан К.</b> · клиент · 5,0 из 5 · 2ГИС</footer></figure><div class="mini"><figure><p style="margin:0">Наконец нашла профессионального специалиста по установке сигнализации. Мою проблему, которую не могли устранить долгое время, он решил за короткий срок. Всё чётко и грамотно объяснил.</p><figcaption>Дина Н. · 2ГИС</figcaption></figure><figure><p style="margin:0">Мастер своего дела.</p><figcaption>Наталья · 2ГИС</figcaption></figure></div><p class="note" style="border-color:#B7C49B;color:#4F5C40">Всего в карточке 6 оценок и 4 отзыва. Тексты приведены как в 2ГИС.</p></div></section><section class="sec" id="faq"><div class="wrap"><div class="sec-h"><span class="num">04 / Вопросы</span><h2>Коротко о главном</h2></div><div class="faq"><details><summary>Когда можно приехать?</summary><p>Студия работает круглосуточно, но приём по предварительной записи — и на Аскарова, и на Чуланова. Позвоните, договоритесь о времени, и машину поставят в бокс, а не оставят ждать во дворе.</p></details><details><summary>Сколько стоит установка?</summary><p>Прайса в карточке 2ГИС нет, поэтому цену называем до работ: она зависит от модели авто и от комплекта. Позвоните, скажите, что за машина и что хотите поставить, — получите сумму до визита, а не «по факту».</p></details><details><summary>Возьмётесь за машину, где сигнализацию ставили другие?</summary><p>Да. В отзывах есть история, где прежние установщики долго не могли найти причину, а здесь разобрались за короткий срок. Сначала смотрим, что и как подключено, потом говорим, что делать и сколько это стоит.</p></details><details><summary>Работаете только по сигнализациям?</summary><p>Основное — продажа и установка автосигнализаций. Вместе с ними ставим видеорегистраторы, в том числе с задней камерой, и делаем скрытую проводку. Остальное уточняйте по телефону.</p></details></div></div></section><section class="sec" id="contacts"><div class="wrap"><div class="sec-h"><span class="num">05 / Адреса</span><h2>Куда приехать</h2></div><div class="cont"><div><a class="tel-big" href="tel:+77017760937"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 3h3l2 5-2.2 1.6a13 13 0 0 0 6.6 6.6L16 14l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.2 2 2 0 0 1 5 3z"/></svg><span><span class="k">Телефон и WhatsApp</span><b>+7 701 776 09 37</b></span></a><div style="display:grid;gap:9px;margin-top:9px"><div class="addr"><span class="lb">Студия</span><span class="st">улица Аскарова, 21/14</span><span class="sm">ЖК Аль-Фараби, −2 этаж · круглосуточно, по предварительной записи</span></div><div class="addr"><span class="lb">Вторая точка</span><span class="st">улица Чуланова, 77</span><span class="sm">круглосуточно, по предварительной записи</span></div></div><div style="margin-top:12px;display:flex;gap:8px;align-items:center;color:#8FA79A;font-size:13px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.4l3.4 2"/></svg><span>круглосуточно, по предварительной записи, Наурызбайский район</span></div><div class="hours"><div><span>Пн</span><b>круглосуточно</b></div><div><span>Вт</span><b>круглосуточно</b></div><div><span>Ср</span><b>круглосуточно</b></div><div><span>Чт</span><b>круглосуточно</b></div><div><span>Пт</span><b>круглосуточно</b></div><div><span>Сб</span><b>круглосуточно</b></div><div><span>Вс</span><b>круглосуточно</b></div></div><div class="chips"><a href="https://wa.me/77017760937" target="_blank" rel="noopener"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1.1.1-1.8-.1-1.8-.6-3.6-2.2-4.6-3.9-.4-.7-.7-1.5-.6-2.1 0-.5.4-1.3.8-1.6.2-.2.4-.2.6-.2h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.4.8 1.4 1.8 2.2 2.2.3.1.4.1.6-.1l.6-.7c.1-.2.3-.2.5-.1l1.6.8c.2.1.3.2.3.4 0 .2 0 .3-.1.6z"/></svg>WhatsApp</a><a href="https://2gis.kz/almaty/firm/70000001035134585" target="_blank" rel="noopener">Карточка в 2ГИС</a><a href="https://2gis.kz/almaty/firm/70000001113541500" target="_blank" rel="noopener">Чуланова, 77 в 2ГИС</a></div></div><div id="map"></div></div></div></section><section class="final"><div class="wrap"><span class="num mono" style="color:#C6F04D">Запись</span><h2>Скажите модель — назовём цену до работ</h2><p>Позвоните или напишите в WhatsApp: что за машина, что нужно поставить и когда удобно приехать. Отвечаем круглосуточно, приём — по записи.</p><div class="cta"><a class="btn btn-a" href="https://wa.me/77017760937" target="_blank" rel="noopener"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1.1.1-1.8-.1-1.8-.6-3.6-2.2-4.6-3.9-.4-.7-.7-1.5-.6-2.1 0-.5.4-1.3.8-1.6.2-.2.4-.2.6-.2h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.4.8 1.4 1.8 2.2 2.2.3.1.4.1.6-.1l.6-.7c.1-.2.3-.2.5-.1l1.6.8c.2.1.3.2.3.4 0 .2 0 .3-.1.6z"/></svg><span>Написать в WhatsApp</span></a><a class="btn btn-b" href="tel:+77017760937"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 3h3l2 5-2.2 1.6a13 13 0 0 0 6.6 6.6L16 14l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.2 2 2 0 0 1 5 3z"/></svg><span>+7 701 776 09 37</span></a></div></div></section><footer class="ft"><div class="wrap"><div>Premium install studio · улица Аскарова, 21/14 (ЖК Аль-Фараби, −2 этаж) и улица Чуланова, 77, Алматы · +7 701 776 09 37</div><div>Данные сверены по карточке 2ГИС 14.12.2026. Рейтинг и отзывы — 2ГИС.</div><div><a class="fnt" href="https://fntai.org" target="_blank" rel="noopener">Сайт сделан бесплатно · FNT AI</a></div></div></footer><div class="sticky" id="sticky"><a class="btn btn-a" href="https://wa.me/77017760937" target="_blank" rel="noopener"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1.1.1-1.8-.1-1.8-.6-3.6-2.2-4.6-3.9-.4-.7-.7-1.5-.6-2.1 0-.5.4-1.3.8-1.6.2-.2.4-.2.6-.2h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.4.8 1.4 1.8 2.2 2.2.3.1.4.1.6-.1l.6-.7c.1-.2.3-.2.5-.1l1.6.8c.2.1.3.2.3.4 0 .2 0 .3-.1.6z"/></svg><span>WhatsApp</span></a><a class="btn btn-b" href="tel:+77017760937"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 3h3l2 5-2.2 1.6a13 13 0 0 0 6.6 6.6L16 14l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.2 2 2 0 0 1 5 3z"/></svg><span>Позвонить</span></a></div><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
+document.documentElement.classList.add("js");
+var bar=document.getElementById("sticky");
+window.addEventListener("scroll",function(){if(bar)bar.classList.toggle("on",window.scrollY>window.innerHeight*0.55);},{passive:true});
+var items=document.querySelectorAll(".sec-h,.acc details,.rail-r,.quote,.mini figure,.gal figure,.addr,.faq details");
+items.forEach(function(el){el.classList.add("reveal");});
+if(window.IntersectionObserver){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{rootMargin:"0px 0px -6% 0px"});items.forEach(function(el){io.observe(el);});}else{items.forEach(function(el){el.classList.add("in");});}
+setTimeout(function(){items.forEach(function(el){el.classList.add("in");});},2000);
+if(window.L){var lat=43.180605,lon=76.868192;var map=L.map("map",{scrollWheelZoom:false}).setView([lat,lon],17);
+L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"(c) OpenStreetMap"}).addTo(map);
+L.marker([lat,lon]).addTo(map).bindPopup("<b>Premium install studio</b><br>Аскарова 21/14, ЖК Аль-Фараби");
+setTimeout(function(){map.invalidateSize();},500);}
+</script></body></html>
